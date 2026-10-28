@@ -17,7 +17,8 @@ I work with cloud architecture, infrastructure, automation, and backend systems,
 ## Active certifications
 
 <p align="left">
-  <a href="https://www.credly.com/badges/88ee8fe5-2df8-4499-bd13-bff6f6267502/public_url"><img src="certifications/aws-saa-c03.png" alt="AWS Solutions Architect Associate" width="16%"></a>
-  <a href="https://www.credly.com/badges/73358ff6-213a-462b-b5eb-a790c4113ce7/public_url"><img src="certifications/aws-aif-c01.png" alt="AWS AI Practitioner" width="16%"></a>
-  <a href="https://www.credly.com/badges/a5dfe2cf-2d3a-457a-9e44-53e446a254bb/public_url"><img src="certifications/aws-clf-c02.png" alt="AWS Cloud Practitioner" width="16%"></a>
+  <a href="https://www.credly.com/badges/88ee8fe5-2df8-4499-bd13-bff6f6267502/public_url"><img src="certifications/aws-saa-c03.png" alt="AWS Solutions Architect Associate" width="14%"></a>
+  <a href="https://www.credly.com/badges/5dda623f-4f43-45c2-bc60-5c19d13d2cf0/public_url"><img src="certifications/aws-aib-c01.png" alt="AWS AI Business Strategist" width="14%"></a>
+  <a href="https://www.credly.com/badges/73358ff6-213a-462b-b5eb-a790c4113ce7/public_url"><img src="certifications/aws-aif-c01.png" alt="AWS AI Practitioner" width="14%"></a>
+  <a href="https://www.credly.com/badges/a5dfe2cf-2d3a-457a-9e44-53e446a254bb/public_url"><img src="certifications/aws-clf-c02.png" alt="AWS Cloud Practitioner" width="14%"></a>
 </p>
