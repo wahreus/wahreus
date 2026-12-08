@@ -22,3 +22,7 @@ I work with cloud architecture, infrastructure, automation, and backend systems,
   <a href="https://www.credly.com/badges/73358ff6-213a-462b-b5eb-a790c4113ce7/public_url"><img src="certifications/aws-aif-c01.png" alt="AWS AI Practitioner" width="14%"></a>
   <a href="https://www.credly.com/badges/a5dfe2cf-2d3a-457a-9e44-53e446a254bb/public_url"><img src="certifications/aws-clf-c02.png" alt="AWS Cloud Practitioner" width="14%"></a>
 </p>
+
+<p align="left">
+  <a href="https://www.credly.com/badges/00c50fe1-2001-43e4-920e-5bc66d7b6a6a"><img src="certifications/finops-certified-practitioner.png" alt="FinOps Certified Practitioner" width="14%"></a>
+</p>
